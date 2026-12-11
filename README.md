@@ -1,10 +1,11 @@
-# Hi, I'm Anugrah Kariyatt
+### Hi, I'm Anugrah Kariyatt 
+**Full Stack Developer | MERN Stack Developer | Backend & Application Support**
 
-## Full Stack Developer | MERN Stack Developer 
+I'm a Full Stack Developer with hands-on experience gained through a MERN Stack internship at **Limenzy Technologies Pvt. Ltd.** I build and maintain web applications using **Next.js, React.js, Node.js, Express.js, TypeScript, and MongoDB**, with a strong focus on backend development, API troubleshooting, and keeping applications running smoothly.
 
-I'm a Full Stack Developer with hands-on industry experience gained through a MERN Stack internship at **Limizny Technologies Pvt. Ltd.** I build scalable web applications using **Next.js, React.js, Node.js, Express.js, TypeScript, and MongoDB**, with a strong interest in backend development, system design, and modern software architecture.
+I enjoy designing RESTful APIs, debugging application and authentication issues, implementing secure access workflows (JWT, Google OAuth, RBAC), and building workflow automations using **Google Gemini API, n8n, Stripe, and Cloudinary**. Through my internship and projects, I've practiced endpoint testing in Postman, log and error investigation, and writing clear documentation to resolve technical issues efficiently.
 
-I enjoy designing RESTful APIs, implementing secure authentication and authorization, integrating AI-powered features, and building workflow automation using technologies like **Gemini API**, **n8n**, **Stripe**, and **Cloudinary**. I'm passionate about writing clean, maintainable code and continuously improving my backend engineering skills.
+I'm passionate about writing clean, maintainable code, learning new backend technologies, and solving real-world application problems.
 
 ---
 
